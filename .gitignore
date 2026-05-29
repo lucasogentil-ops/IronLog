@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Expo / React Native generated files
+.expo/
+**/.expo/
+dist/
+build/
+*.apk
+*.aab
+
+# Local archive / starter template leftovers
+Ironlog-app/archive/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json

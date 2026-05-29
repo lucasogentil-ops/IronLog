@@ -1,0 +1,15 @@
+{
+  "name": "ironlog",
+  "version": "1.0.0",
+  "description": "Full-stack Expo, Express, and MySQL progress tracking app.",
+  "main": "index.js",
+  "scripts": {
+    "app": "npm --prefix Ironlog-app run start:clear",
+    "backend": "npm --prefix Ironlog-backend run dev",
+    "test": "node Ironlog-app/src/utils/confirmDestructive.test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "ironlog-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "dev": "expo start --dev-client",
+    "start:clear": "expo start -c",
+    "build:android:preview": "eas build --platform android --profile preview",
+    "build:android:production": "eas build --platform android --profile production",
+    "build:ios:production": "eas build --platform ios --profile production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@expo/ngrok": "^4.1.3",
+    "axios": "^1.15.2",
+    "expo": "^55.0.18",
+    "expo-secure-store": "^55.0.13",
+    "react": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-web": "^0.21.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "nodemon": "^3.1.14",
+    "typescript": "~5.9.2"
+  }
+}
