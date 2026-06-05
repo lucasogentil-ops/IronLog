@@ -15,6 +15,32 @@ This project was built to practice the essentials of a real full-stack app:
 - Mobile API testing
 - EAS build preparation
 
+## Current Status
+
+Ironlog is currently published as a GitHub portfolio project and learning app. The core full-stack flow works locally: users can register, log in, create goals, update progress, edit targets, and view dashboard data through the mobile app and Express API.
+
+The project is not presented as a finished production app yet. The next production step is hosting the backend and database, then pointing the Expo app at that hosted API for preview and store builds.
+
+## What This Project Demonstrates
+
+- Building a React Native mobile app with Expo
+- Creating an Express REST API
+- Connecting an API to a MySQL database
+- Using JWT authentication and protected routes
+- Separating local secrets from public repo files
+- Preparing mobile builds with EAS
+- Documenting setup steps for another developer
+
+## Planned Improvements
+
+- Host the backend and database using a production-ready provider
+- Update production builds to use the hosted API URL
+- Add more validation and user-friendly error messages
+- Improve goal input controls, including date and category pickers
+- Add broader automated tests for API routes and app logic
+- Polish mobile UI spacing and phone-specific layouts
+- Prepare store assets such as screenshots and privacy policy
+
 ## Tech Stack
 
 ### Mobile App
@@ -148,16 +174,16 @@ npm install
 npm run start:clear
 ```
 
-For phone testing, update:
+For phone testing, create a local `.env` file:
 
 ```txt
-Ironlog-app/src/config/apiConfig.js
+Ironlog-app/.env
 ```
 
-Use your computer's Wi-Fi IPv4 address:
+Use your computer's Wi-Fi IPv4 address inside that file:
 
-```js
-http://YOUR_LOCAL_IP:5000/api
+```txt
+EXPO_PUBLIC_API_BASE_URL=http://YOUR_LOCAL_IP:5000/api
 ```
 
 ## EAS Preview Build
